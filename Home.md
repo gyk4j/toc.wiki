@@ -16,9 +16,10 @@ Linux distributions [CentOS Stream][centos], [Ubuntu][ubuntu] and
 
 Subsequently, a web frontend built on [React framework][react], 
 [ECMAScript][es] and [Material Design for Bootstrap (MDB)][mdb] was developed. 
-Screenshots of this UI mockup can be seen in the [User Guide](User-Guide).
+Screenshots of this UI mockup can be seen in the [User Guide](3.0-User-Guide).
 
 [[assets/images/05-toc-progress.png|alt=TOC UI mockup]]
+*Fig. 1: UI mockup screenshot of TOC*
 
 A [Go][golang]-based backend API accompanies the React-based web frontend. This
 forms the basis for experimenting with [Swagger][swagger] and 
