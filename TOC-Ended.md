@@ -1,0 +1,1 @@
+[[assets/images/07-toc-ended.png|alt=TOC ended]]

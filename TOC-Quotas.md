@@ -1,0 +1,1 @@
+[[assets/images/06-toc-quota.png|alt=List storage quotas]]

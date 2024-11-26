@@ -1,0 +1,1 @@
+[[assets/images/03-toc-statistics.png|alt=View statistics]]
