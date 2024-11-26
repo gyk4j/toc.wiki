@@ -1,0 +1,1 @@
+Copyright &copy; 2024 gyk4j. All rights reserved.
