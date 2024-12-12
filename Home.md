@@ -14,6 +14,10 @@ environment for developers. This supports virtualization guests running popular
 Linux distributions [CentOS Stream][centos], [Ubuntu][ubuntu] and 
 [Alpine Linux][alpine].
 
+Later, an equivalent [Terraform][terraform] configuration to replicate the same
+setup for the [Amazon Web Services (AWS)][aws] was created to support 
+deployment of a system mock-up to the public cloud infrastructure. 
+
 Subsequently, a web frontend built on [React framework][react], 
 [ECMAScript][es] and [Material Design for Bootstrap (MDB)][mdb] was developed. 
 Screenshots of this UI mockup can be seen in the [User Guide](3.0-User-Guide).
@@ -44,6 +48,8 @@ To find out how to build and deploy TOC, consult the
 [centos]: https://www.centos.org/centos-stream/
 [ubuntu]: https://ubuntu.com/
 [alpine]: https://alpinelinux.org/
+[terraform]: https://www.terraform.io/
+[aws]: https://aws.amazon.com/
 [react]: https://react.dev/
 [es]: https://ecma-international.org/publications-and-standards/standards/ecma-262/
 [mdb]: https://mdbootstrap.com/
